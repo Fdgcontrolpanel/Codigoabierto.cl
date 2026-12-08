@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08213e" />
+    <title>Codigoabierto.cl — Noticias jurídicas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead-main">
+        <a class="corner-logo" href="#" aria-label="Codigoabierto.cl inicio">
+          <span class="corner-logo-mark">CA</span>
+          <span class="corner-logo-name">Codigoabierto<span>.cl</span></span>
+        </a>
+
+        <p class="edition">Edición Chile<br /><span>Noticias jurídicas</span></p>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="#legislacion">Legislación</a>
+          <a href="#tributario">Tributario</a>
+          <a href="#asesorias">Asesorías</a>
+          <a class="social-link" href="https://instagram.com/Codigoabierto.cl" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+
+        <button class="menu-button" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <div class="ticker" aria-label="Información destacada">
+        <strong>Última hora</strong>
+        <div class="ticker-track">
+          <span>Nuevas leyes</span>
+          <span>Beneficios tributarios</span>
+          <span>Análisis jurídico</span>
+          <span>Asesoría legal</span>
+        </div>
+        <time datetime="2026-12-08">08 de diciembre de 2026</time>
+      </div>
+    </header>
+
+    <main>
+      <section class="front-page" aria-labelledby="hero-title">
+        <div class="lead-story">
+          <p class="section-kicker"><span></span> Portada</p>
+          <h1 id="hero-title">Las leyes que te benefician,<br /><em>explicadas con claridad.</em></h1>
+          <p class="lead-copy">Información jurídica rigurosa, mirada crítica y asesoría cercana para comprender los cambios que afectan a las personas y organizaciones.</p>
+          <a class="lead-link" href="#pappers">Leer la edición <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="pappers" id="pappers" aria-labelledby="pappers-title">
+        <header class="pappers-header">
+          <div>
+            <p>Secciones</p>
+            <h2 id="pappers-title">Pappers jurídicos</h2>
+          </div>
+          <span>Edición 001</span>
+        </header>
+
+        <div class="pappers-grid">
+          <article class="paper paper-featured" id="legislacion">
+            <div class="paper-index">01</div>
+            <p class="paper-topic">Actualidad jurídica</p>
+            <h3>Nuevas legislaciones</h3>
+            <div class="paper-placeholder" aria-label="Contenido próximamente"><span>Próximamente</span></div>
+            <a href="#legislacion" aria-label="Ver nuevas legislaciones">Leer más <span>↗</span></a>
+          </article>
+
+          <article class="paper" id="tributario">
+            <div class="paper-index">02</div>
+            <p class="paper-topic">Guías e información</p>
+            <h3>Beneficios tributarios</h3>
+            <div class="paper-placeholder" aria-label="Contenido próximamente"><span>Próximamente</span></div>
+            <a href="#tributario" aria-label="Ver beneficios tributarios">Leer más <span>↗</span></a>
+          </article>
+
+          <article class="paper paper-dark" id="asesorias">
+            <div class="paper-index">03</div>
+            <p class="paper-topic">Nuestro enfoque</p>
+            <h3>Asesorías legales</h3>
+            <div class="paper-placeholder" aria-label="Contenido próximamente"><span>Próximamente</span></div>
+            <a href="#asesorias" aria-label="Ver asesorías legales">Leer más <span>↗</span></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
