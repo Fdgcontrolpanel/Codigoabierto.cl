@@ -1,5 +1,6 @@
 const menuButton = document.querySelector('.menu-button');
 const navigation = document.querySelector('.main-nav');
+const aboutSection = document.querySelector('#nosotros');
 
 menuButton?.addEventListener('click', () => {
   const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
@@ -43,3 +44,16 @@ filters.forEach((filter) => {
 });
 
 search?.addEventListener('input', filterPublications);
+
+function syncAboutVisibility() {
+  aboutSection?.classList.toggle('is-open', window.location.hash === '#nosotros');
+}
+
+document.querySelectorAll('a[href="#nosotros"]').forEach((link) => {
+  link.addEventListener('click', () => {
+    aboutSection?.classList.add('is-open');
+  });
+});
+
+window.addEventListener('hashchange', syncAboutVisibility);
+syncAboutVisibility();
