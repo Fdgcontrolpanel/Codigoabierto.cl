@@ -91,8 +91,9 @@ a { color: inherit; }
 .method span { color: rgba(244,238,220,.82); font-size: 9px; line-height: 1.55; }
 
 .about { min-height: 48px; padding: 6px 32px; }
-.about-heading { min-width: 0; }
-.about h2 { margin: 0; color: var(--navy); font-family: "Cormorant Garamond", serif; font-size: 44px; line-height: 1; }
+.about-heading { position: relative; min-width: 0; min-height: 34px; display: flex; align-items: center; }
+.about-heading .eyebrow { position: absolute; left: 50%; margin: 0; transform: translateX(-50%); }
+.about h2 { width: 100%; margin: 0; color: var(--navy); font-family: "Cormorant Garamond", serif; font-size: 44px; line-height: 1; }
 .about-toggle { width: 100%; padding: 0; display: flex; align-items: center; justify-content: flex-end; gap: 24px; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .about-icon { width: 34px; height: 34px; flex-basis: 34px; display: grid; place-items: center; border: 1px solid rgba(20,44,73,.22); border-radius: 50%; color: var(--navy); font-family: "Inter", sans-serif; font-size: 24px; font-weight: 400; transition: transform .28s ease, background .28s ease, color .28s ease; }
 .about-panel { max-height: 0; overflow: hidden; opacity: 0; transform: translateY(-8px); transition: max-height .45s ease, opacity .28s ease, transform .28s ease, margin .28s ease; }
