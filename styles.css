@@ -18,6 +18,7 @@ a { color: inherit; }
 .brand { display: inline-flex; align-items: center; gap: 13px; text-decoration: none; color: var(--navy); flex-shrink: 0; }
 .brand-seal { width: 58px; height: 58px; display: grid; place-items: center; }
 .brand-seal svg { width: 58px; height: 58px; fill: none; stroke: currentColor; stroke-width: 1.15; }
+.brand-seal img { width: 58px; height: 58px; display: block; }
 .brand-copy { display: flex; flex-direction: column; }
 .brand-copy strong { font-family: "Cormorant Garamond", serif; font-size: 22px; line-height: 1; letter-spacing: 1.2px; }
 .brand-copy small { margin-top: 7px; color: var(--gold); font-size: 8px; line-height: 1; font-weight: 700; letter-spacing: 3.2px; }
@@ -159,6 +160,7 @@ footer { background: var(--navy-deep); color: var(--ivory); }
   .site-header { height: 82px; }
   .header-inner { width: calc(100% - 32px); }
   .brand-seal, .brand-seal svg { width: 48px; height: 48px; }
+  .brand-seal, .brand-seal img { width: 48px; height: 48px; }
   .brand-copy strong { font-size: 16px; }
   .main-nav { display: none; }
   .header-cta { display: none; }
