@@ -109,18 +109,33 @@ footer { background: var(--navy-deep); color: var(--ivory); }
 .socials a { width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid rgba(244,238,220,.22); color: var(--ivory); text-decoration: none; font-size: 8px; }
 
 /* Lectura de articles */
-.article-page { background: #FFFFFF; }
-body.article-page, .article-page main, .article-page .article { background: #FFFFFF; }
-.article { background: #FFFFFF; }
-.article-layout-clean { width: min(760px, calc(100% - 40px)); display: block; margin: 0 auto; }
-.article-layout-clean .article-body { max-width: 760px; }
-.article-header { width: min(760px, calc(100% - 40px)); padding: 64px 0 34px; border-bottom: 1px solid rgba(20,44,73,.12); }
-.article-header h1 { max-width: 760px; }
-.article-cover, .article-share { display: none; }
-.article-body h2 { padding-top: 8px; }
-.article-body p, .article-body li { font-size: 16px; }
-.article-body blockquote { background: #F8F6EF; }
-.article-page footer { margin-top: 70px; }
+.article-page { background: var(--paper); }
+.article { padding-bottom: 100px; }
+.article-header { width: min(820px, calc(100% - 40px)); margin: 0 auto; padding: 72px 0 38px; text-align: center; }
+.article-back { display: inline-block; margin-bottom: 36px; color: #81704f; text-decoration: none; font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.article-category { margin: 0 0 16px; color: #9a8357; font-size: 9px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+.article-header h1 { margin: 0; color: var(--navy); font-family: "Cormorant Garamond", serif; font-size: clamp(48px, 7vw, 74px); line-height: .96; letter-spacing: -2px; }
+.article-deck { max-width: 680px; margin: 24px auto 20px; color: #626a70; font-family: "Libre Baskerville", serif; font-size: 14px; line-height: 1.8; }
+.article-byline { display: flex; justify-content: center; gap: 16px; color: #898b8d; font-size: 9px; text-transform: uppercase; letter-spacing: .7px; }
+.article-byline strong { color: var(--navy); }
+.article-cover { max-width: calc(100% - 32px); width: min(1180px, calc(100% - 64px)); height: 430px; margin: 0 auto 58px; overflow: hidden; }
+.article-cover img { max-width: 100%; width: 100%; height: 100%; object-fit: cover; filter: saturate(.72) contrast(.94); }
+.article-layout { width: min(1040px, calc(100% - 64px)); margin: 0 auto; display: grid; grid-template-columns: 140px minmax(0, 720px); gap: 60px; justify-content: center; }
+.article-share { display: flex; flex-direction: column; gap: 12px; color: #8b8e91; font-size: 9px; text-transform: uppercase; letter-spacing: 1px; }
+.article-share a { color: var(--navy); text-decoration: none; }
+.article-body { min-width: 0; max-width: 720px; }
+.article-body h2 { margin: 48px 0 18px; color: var(--navy); font-family: "Cormorant Garamond", serif; font-size: 38px; line-height: 1.05; }
+.article-body h3 { margin: 28px 0 12px; color: var(--navy); font-family: "Cormorant Garamond", serif; font-size: 26px; }
+.article-body p, .article-body li { color: #41484d; font-family: "Libre Baskerville", serif; font-size: 16px; line-height: 1.95; }
+.article-body li { margin-bottom: 8px; }
+.article-body ol, .article-body ul { padding-left: 22px; }
+.article-lead { margin-top: 0; font-size: 18px !important; line-height: 1.85 !important; color: var(--navy) !important; }
+.article-body blockquote { margin: 28px 0; padding: 24px 28px; border-left: 3px solid var(--gold); background: var(--ivory); color: var(--navy); font-family: "Libre Baskerville", serif; font-size: 15px; line-height: 1.8; }
+.article-table-wrap { margin: 24px 0 34px; overflow-x: auto; max-width: 100%; }
+.article-table { width: 100%; border-collapse: collapse; font-family: "Inter", sans-serif; font-size: 12px; table-layout: fixed; }
+.article-table th, .article-table td { padding: 13px 14px; border: 1px solid rgba(20,44,73,.14); text-align: left; overflow-wrap: anywhere; }
+.article-table th { background: var(--ivory); color: var(--navy); }
+.article-disclaimer { margin-top: 42px; padding: 20px 24px; border-top: 1px solid rgba(20,44,73,.14); border-bottom: 1px solid rgba(20,44,73,.14); color: #70757a; font-family: "Libre Baskerville", serif; font-size: 12px; line-height: 1.7; }
 
 @media (max-width: 980px) {
   .header-inner { width: calc(100% - 40px); }
