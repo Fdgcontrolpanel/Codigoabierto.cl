@@ -1,6 +1,7 @@
 const menuButton = document.querySelector('.menu-button');
 const navigation = document.querySelector('.main-nav');
 const aboutSection = document.querySelector('#nosotros');
+const aboutToggle = document.querySelector('.about-toggle');
 
 menuButton?.addEventListener('click', () => {
   const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
@@ -45,13 +46,26 @@ filters.forEach((filter) => {
 
 search?.addEventListener('input', filterPublications);
 
+function setAboutOpen(open) {
+  aboutSection?.classList.toggle('is-open', open);
+  aboutToggle?.setAttribute('aria-expanded', String(open));
+  aboutToggle?.setAttribute('aria-label', open ? 'Ocultar información sobre nosotros' : 'Mostrar información sobre nosotros');
+  const icon = document.querySelector('.about-icon');
+  if (icon) icon.textContent = open ? '×' : '+';
+}
+
+aboutToggle?.addEventListener('click', () => {
+  const open = aboutToggle.getAttribute('aria-expanded') !== 'true';
+  setAboutOpen(open);
+});
+
 function syncAboutVisibility() {
-  aboutSection?.classList.toggle('is-open', window.location.hash === '#nosotros');
+  setAboutOpen(window.location.hash === '#nosotros');
 }
 
 document.querySelectorAll('a[href="#nosotros"]').forEach((link) => {
   link.addEventListener('click', () => {
-    aboutSection?.classList.add('is-open');
+    setAboutOpen(true);
   });
 });
 
