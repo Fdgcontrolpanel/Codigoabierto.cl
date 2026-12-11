@@ -3,93 +3,128 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#08213e" />
-    <title>Codigoabierto.cl — Noticias jurídicas</title>
+    <meta name="theme-color" content="#142C49" />
+    <meta name="description" content="Código Abierto — Derecho para Todos. Investigación jurídica, asesorías y pensamiento académico." />
+    <title>Código Abierto — Derecho para Todos</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="masthead">
-      <div class="masthead-main">
-        <a class="corner-logo" href="#" aria-label="Codigoabierto.cl inicio">
-          <span class="corner-logo-mark">CA</span>
-          <span class="corner-logo-name">Codigoabierto<span>.cl</span></span>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="Código Abierto — inicio">
+          <span class="brand-seal" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"/><path d="M32 10v44M20 20h24M18 22l14 22 14-22M14 48h36"/><circle cx="32" cy="32" r="4"/></svg>
+          </span>
+          <span class="brand-copy"><strong>CÓDIGO ABIERTO</strong><small>DERECHO PARA TODOS</small></span>
         </a>
 
-        <p class="edition">Edición Chile<br /><span>Noticias jurídicas</span></p>
-
         <nav class="main-nav" aria-label="Navegación principal">
-          <a href="#legislacion">Legislación</a>
-          <a href="#tributario">Tributario</a>
+          <a class="active" href="#inicio">Inicio</a>
+          <a href="#publicaciones">Papers</a>
           <a href="#asesorias">Asesorías</a>
-          <a class="social-link" href="https://instagram.com/Codigoabierto.cl" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="#nosotros">Sobre nosotros</a>
+          <a href="#contacto">Contacto</a>
         </nav>
 
-        <button class="menu-button" type="button" aria-label="Abrir menú" aria-expanded="false">
-          <span></span><span></span>
-        </button>
-      </div>
-
-      <div class="ticker" aria-label="Información destacada">
-        <strong>Última hora</strong>
-        <div class="ticker-track">
-          <span>Nuevas leyes</span>
-          <span>Beneficios tributarios</span>
-          <span>Análisis jurídico</span>
-          <span>Asesoría legal</span>
-        </div>
-        <time datetime="2026-12-08">08 de diciembre de 2026</time>
+        <a class="header-cta" href="#contacto">CONSULTA AQUÍ</a>
+        <button class="menu-button" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
       </div>
     </header>
 
     <main>
-      <section class="front-page" aria-labelledby="hero-title">
-        <div class="lead-story">
-          <p class="section-kicker"><span></span> Portada</p>
-          <h1 id="hero-title">Las leyes que te benefician,<br /><em>explicadas con claridad.</em></h1>
-          <p class="lead-copy">Información jurídica rigurosa, mirada crítica y asesoría cercana para comprender los cambios que afectan a las personas y organizaciones.</p>
-          <a class="lead-link" href="#pappers">Leer la edición <span aria-hidden="true">→</span></a>
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-shade"></div>
+        <div class="hero-inner">
+          <p class="eyebrow"><span></span> Investigación jurídica</p>
+          <h1 id="hero-title">El derecho, explicado con profundidad.</h1>
+          <p class="hero-copy">Investigación jurídica, asesorías y análisis desde una perspectiva académica y práctica.</p>
+          <a class="hero-button" href="#publicaciones">EXPLORAR PAPERS <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
-      <section class="pappers" id="pappers" aria-labelledby="pappers-title">
-        <header class="pappers-header">
-          <div>
-            <p>Secciones</p>
-            <h2 id="pappers-title">Pappers jurídicos</h2>
-          </div>
-          <span>Edición 001</span>
+      <section class="services" aria-label="Servicios principales">
+        <article>
+          <svg class="service-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 18c-7-5-16-6-24-3v33c8-3 17-2 24 3 7-5 16-6 24-3V15c-8-3-17-2-24 3Z"/><path d="M32 18v33M12 22c6-2 12-1 16 2M36 24c4-3 10-4 16-2M12 29c6-2 12-1 16 2M36 31c4-3 10-4 16-2"/></svg>
+          <div><h2>Papers e investigación</h2><p>Contenido jurídico de calidad</p></div>
+        </article>
+        <article>
+          <svg class="service-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 9v43M16 52h32M22 52l-4 6M42 52l4 6M18 17h28M32 17l-12 17h24L32 17ZM20 34v13M44 34v13M12 34h16M36 34h16M12 34c0 7 16 7 16 0M36 34c0 7 16 7 16 0"/></svg>
+          <div><h2>Asesorías jurídicas</h2><p>Orientación experta y personalizada</p></div>
+        </article>
+        <article>
+          <svg class="service-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 52V34M32 34C20 33 12 25 12 13c10 1 18 7 20 21ZM32 34c12-1 20-9 20-21-10 1-18 7-20 21ZM32 34c-8-7-11-15-9-24 8 4 11 12 9 24ZM32 34c8-7 11-15 9-24-8 4-11 12-9 24ZM22 52h20M18 58h28"/></svg>
+          <div><h2>Pensamiento jurídico</h2><p>Tradición, análisis y razón</p></div>
+        </article>
+      </section>
+
+      <section class="publications" id="publicaciones" aria-labelledby="publications-title">
+        <header class="section-heading">
+          <div><p class="eyebrow dark"><span></span> Biblioteca jurídica</p><h2 id="publications-title">Últimas publicaciones</h2></div>
+          <p>Análisis, doctrina y reflexión jurídica para una mejor comprensión del derecho.</p>
         </header>
 
-        <div class="pappers-grid">
-          <article class="paper paper-featured" id="legislacion">
-            <div class="paper-index">01</div>
-            <p class="paper-topic">Actualidad jurídica</p>
-            <h3>Nuevas legislaciones</h3>
-            <div class="paper-placeholder" aria-label="Contenido próximamente"><span>Próximamente</span></div>
-            <a href="#legislacion" aria-label="Ver nuevas legislaciones">Leer más <span>↗</span></a>
-          </article>
+        <div class="publication-tools">
+          <label class="search-box" for="paper-search"><span aria-hidden="true">⌕</span><input id="paper-search" type="search" placeholder="Buscar papers" /></label>
+          <div class="filters" aria-label="Filtrar por rama del derecho">
+            <button class="filter active" type="button" data-filter="todos">Todos</button>
+            <button class="filter" type="button" data-filter="civil">Civil</button>
+            <button class="filter" type="button" data-filter="constitucional">Constitucional</button>
+            <button class="filter" type="button" data-filter="penal">Penal</button>
+          </div>
+        </div>
 
-          <article class="paper" id="tributario">
-            <div class="paper-index">02</div>
-            <p class="paper-topic">Guías e información</p>
-            <h3>Beneficios tributarios</h3>
-            <div class="paper-placeholder" aria-label="Contenido próximamente"><span>Próximamente</span></div>
-            <a href="#tributario" aria-label="Ver beneficios tributarios">Leer más <span>↗</span></a>
+        <div class="publication-grid">
+          <article class="publication-card" data-category="civil">
+            <a class="card-image" href="#" aria-label="Leer paper sobre responsabilidad civil"><img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?auto=format&fit=crop&w=900&q=82" alt="Escultura clásica y arquitectura jurídica" /></a>
+            <div class="card-body"><p class="category">Derecho Civil</p><h3><a href="#">Responsabilidad civil contemporánea y reparación integral</a></h3><div class="card-meta"><time datetime="2026-12-08">8 de diciembre de 2026</time><a href="#">Leer artículo <span>↗</span></a></div></div>
           </article>
-
-          <article class="paper paper-dark" id="asesorias">
-            <div class="paper-index">03</div>
-            <p class="paper-topic">Nuestro enfoque</p>
-            <h3>Asesorías legales</h3>
-            <div class="paper-placeholder" aria-label="Contenido próximamente"><span>Próximamente</span></div>
-            <a href="#asesorias" aria-label="Ver asesorías legales">Leer más <span>↗</span></a>
+          <article class="publication-card" data-category="constitucional">
+            <a class="card-image" href="#" aria-label="Leer paper sobre derecho constitucional"><img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=900&q=82" alt="Arquitectura institucional clásica" /></a>
+            <div class="card-body"><p class="category">Derecho Constitucional</p><h3><a href="#">Estado constitucional y límites del poder público</a></h3><div class="card-meta"><time datetime="2026-11-24">24 de noviembre de 2026</time><a href="#">Leer artículo <span>↗</span></a></div></div>
+          </article>
+          <article class="publication-card" data-category="penal">
+            <a class="card-image" href="#" aria-label="Leer paper sobre derecho penal"><img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=900&q=82" alt="Libros jurídicos antiguos sobre una mesa" /></a>
+            <div class="card-body"><p class="category">Derecho Penal</p><h3><a href="#">Principios de legalidad y garantías procesales</a></h3><div class="card-meta"><time datetime="2026-11-10">10 de noviembre de 2026</time><a href="#">Leer artículo <span>↗</span></a></div></div>
           </article>
         </div>
+        <div class="center-action"><a class="outline-button" href="#">VER TODAS LAS PUBLICACIONES <span>→</span></a></div>
+      </section>
+
+      <section class="consultancy" id="asesorias" aria-labelledby="consultancy-title">
+        <div class="consultancy-image" role="img" aria-label="Columnas arquitectónicas clásicas"></div>
+        <div class="consultancy-content">
+          <p class="eyebrow"><span></span> Asesorías jurídicas</p>
+          <h2 id="consultancy-title">Una respuesta clara, fundada en el rigor.</h2>
+          <p class="consultancy-lead">Acompañamos a personas y organizaciones con asesoría legal rigurosa, personalizada y comprensible.</p>
+          <div class="method">
+            <div><strong>01</strong><span>Diagnóstico<br />jurídico</span></div>
+            <div><strong>02</strong><span>Propuesta de<br />trabajo</span></div>
+            <div><strong>03</strong><span>Orientación<br />estratégica</span></div>
+          </div>
+          <a class="hero-button" href="#contacto">SOLICITAR UNA CONSULTA <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="about" id="nosotros">
+        <div><p class="eyebrow dark"><span></span> Sobre nosotros</p><h2>Conocimiento para comprender.<br />Rigor para actuar.</h2></div>
+        <p>Código Abierto es una plataforma jurídica dedicada a democratizar el conocimiento del derecho mediante investigación académica, publicaciones documentadas y asesorías profesionales.</p>
       </section>
     </main>
+
+    <footer id="contacto">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand footer-logo" href="#inicio"><span class="brand-seal" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"/><path d="M32 10v44M20 20h24M18 22l14 22 14-22M14 48h36"/><circle cx="32" cy="32" r="4"/></svg></span><span class="brand-copy"><strong>CÓDIGO ABIERTO</strong><small>DERECHO PARA TODOS</small></span></a>
+          <p>Plataforma jurídica dedicada a la investigación, el análisis y la asesoría desde una perspectiva académica y práctica.</p>
+        </div>
+        <div class="footer-column"><h3>Navegación</h3><a href="#inicio">Inicio</a><a href="#publicaciones">Papers</a><a href="#asesorias">Asesorías</a><a href="#nosotros">Sobre nosotros</a></div>
+        <div class="footer-column"><h3>Contacto</h3><a href="mailto:contacto@codigoabierto.cl">contacto@codigoabierto.cl</a><a href="tel:+56900000000">+56 9 0000 0000</a><p>Santiago, Chile</p></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Código Abierto. Todos los derechos reservados.</p><p class="motto">Conocimiento <span>·</span> Rigor <span>·</span> Justicia</p><div class="socials"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="LinkedIn">IN</a></div></div>
+    </footer>
 
     <script src="script.js"></script>
   </body>
